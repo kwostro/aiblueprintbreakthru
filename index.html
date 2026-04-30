@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Income Blueprint — Make Your First $1,000 Online With AI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --black: #0a0a0a;
+    --near-black: #111111;
+    --charcoal: #1a1a1a;
+    --dark: #222222;
+    --gold: #f5c842;
+    --gold-light: #fde97a;
+    --gold-dim: #c9a020;
+    --white: #ffffff;
+    --off-white: #f7f4ee;
+    --muted: #999999;
+    --light-gray: #eeebe4;
+    --green: #22c55e;
+    --red: #ef4444;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--black);
+    color: var(--white);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 17px;
+    line-height: 1.65;
+    overflow-x: hidden;
+  }
+
+  /* ─── TOP BAR ─── */
+  .topbar {
+    background: var(--gold);
+    color: var(--black);
+    text-align: center;
+    padding: 10px 20px;
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 0.03em;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  .topbar span { text-decoration: underline; cursor: pointer; }
+
+  /* ─── HERO ─── */
+  .hero {
+    background: var(--near-black);
+    padding: 80px 20px 70px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse 80% 60% at 50% 0%, rgba(245,200,66,0.13) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .hero-eyebrow {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--black);
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 6px 18px;
+    border-radius: 100px;
+    margin-bottom: 28px;
+  }
+  .hero h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(52px, 9vw, 110px);
+    line-height: 0.92;
+    letter-spacing: 0.01em;
+    color: var(--white);
+    max-width: 900px;
+    margin: 0 auto 12px;
+  }
+  .hero h1 .accent { color: var(--gold); }
+  .hero-sub {
+    font-family: 'DM Serif Display', serif;
+    font-style: italic;
+    font-size: clamp(20px, 3vw, 28px);
+    color: var(--off-white);
+    max-width: 680px;
+    margin: 0 auto 40px;
+    opacity: 0.9;
+  }
+  .hero-proof {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-bottom: 50px;
+  }
+  .hero-proof-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: var(--muted);
+  }
+  .hero-proof-item .dot {
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    background: var(--green);
+    flex-shrink: 0;
+  }
+  .hero-cta-block { position: relative; }
+  .cta-btn {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--black);
+    font-weight: 800;
+    font-size: 18px;
+    padding: 20px 50px;
+    border-radius: 6px;
+    text-decoration: none;
+    letter-spacing: 0.02em;
+    transition: transform 0.15s, box-shadow 0.15s;
+    box-shadow: 0 0 0 0 rgba(245,200,66,0.4);
+    cursor: pointer;
+    border: none;
+    animation: pulse-glow 2.5s ease-in-out infinite;
+  }
+  @keyframes pulse-glow {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(245,200,66,0.4); }
+    50% { box-shadow: 0 0 0 18px rgba(245,200,66,0); }
+  }
+  .cta-btn:hover { transform: translateY(-2px); background: var(--gold-light); }
+  .cta-sub-text {
+    margin-top: 14px;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .cta-sub-text strong { color: var(--gold); }
+
+  /* ─── SECTION BASE ─── */
+  section { padding: 80px 20px; }
+  .container { max-width: 780px; margin: 0 auto; }
+  .container-wide { max-width: 1000px; margin: 0 auto; }
+  .section-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 16px;
+  }
+  h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(36px, 6vw, 60px);
+    line-height: 1.0;
+    color: var(--white);
+    margin-bottom: 20px;
+    letter-spacing: 0.02em;
+  }
+  h2 .gold { color: var(--gold); }
+  .lead {
+    font-size: 19px;
+    color: #cccccc;
+    line-height: 1.7;
+    margin-bottom: 30px;
+  }
+  p { margin-bottom: 18px; color: #cccccc; }
+
+  /* ─── PAIN SECTION ─── */
+  .pain-section { background: var(--charcoal); }
+  .pain-list { list-style: none; margin: 30px 0; }
+  .pain-list li {
+    padding: 14px 0 14px 36px;
+    position: relative;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+    color: #bbbbbb;
+    font-size: 17px;
+  }
+  .pain-list li::before {
+    content: '✗';
+    position: absolute;
+    left: 0;
+    color: var(--red);
+    font-weight: 700;
+    font-size: 16px;
+  }
+  .pain-pivot {
+    background: rgba(245,200,66,0.08);
+    border-left: 4px solid var(--gold);
+    padding: 22px 26px;
+    border-radius: 0 8px 8px 0;
+    margin-top: 30px;
+    font-family: 'DM Serif Display', serif;
+    font-style: italic;
+    font-size: 21px;
+    color: var(--off-white);
+    line-height: 1.5;
+  }
+
+  /* ─── WHAT YOU GET ─── */
+  .what-section { background: var(--black); }
+  .modules-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin: 40px 0;
+  }
+  .module-card {
+    background: var(--charcoal);
+    border: 1px solid rgba(245,200,66,0.15);
+    border-radius: 10px;
+    padding: 28px;
+    transition: border-color 0.2s, transform 0.2s;
+  }
+  .module-card:hover { border-color: var(--gold); transform: translateY(-3px); }
+  .module-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 48px;
+    color: rgba(245,200,66,0.18);
+    line-height: 1;
+    margin-bottom: 6px;
+  }
+  .module-title {
+    font-weight: 700;
+    font-size: 17px;
+    color: var(--white);
+    margin-bottom: 10px;
+  }
+  .module-desc { font-size: 14px; color: var(--muted); line-height: 1.6; }
+
+  /* ─── BONUSES ─── */
+  .bonus-section { background: var(--near-black); }
+  .bonus-card {
+    display: flex;
+    gap: 20px;
+    padding: 24px;
+    background: var(--charcoal);
+    border-radius: 10px;
+    margin-bottom: 16px;
+    border: 1px solid rgba(255,255,255,0.06);
+  }
+  .bonus-icon {
+    font-size: 32px;
+    flex-shrink: 0;
+    width: 56px;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(245,200,66,0.1);
+    border-radius: 8px;
+  }
+  .bonus-info .bonus-title {
+    font-weight: 700;
+    font-size: 16px;
+    color: var(--white);
+    margin-bottom: 4px;
+  }
+  .bonus-info .bonus-value {
+    font-size: 12px;
+    color: var(--gold);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 6px;
+  }
+  .bonus-info p { font-size: 14px; color: var(--muted); margin: 0; }
+
+  /* ─── SOCIAL PROOF ─── */
+  .proof-section { background: var(--charcoal); }
+  .testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    margin: 40px 0;
+  }
+  .testimonial-card {
+    background: var(--dark);
+    border-radius: 10px;
+    padding: 26px;
+    border: 1px solid rgba(255,255,255,0.07);
+  }
+  .stars { color: var(--gold); font-size: 16px; margin-bottom: 12px; letter-spacing: 2px; }
+  .testimonial-text {
+    font-style: italic;
+    color: #cccccc;
+    font-size: 15px;
+    line-height: 1.65;
+    margin-bottom: 16px;
+  }
+  .testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .author-avatar {
+    width: 40px; height: 40px;
+    border-radius: 50%;
+    background: var(--gold);
+    color: var(--black);
+    font-weight: 800;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .author-name { font-weight: 700; font-size: 14px; color: var(--white); }
+  .author-role { font-size: 12px; color: var(--muted); }
+
+  /* ─── WHO IS THIS FOR ─── */
+  .for-section { background: var(--black); }
+  .for-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-top: 36px;
+  }
+  @media (max-width: 600px) { .for-grid { grid-template-columns: 1fr; } }
+  .for-card {
+    border-radius: 10px;
+    padding: 24px;
+  }
+  .for-card.yes {
+    background: rgba(34,197,94,0.07);
+    border: 1px solid rgba(34,197,94,0.25);
+  }
+  .for-card.no {
+    background: rgba(239,68,68,0.05);
+    border: 1px solid rgba(239,68,68,0.15);
+  }
+  .for-card-title {
+    font-weight: 800;
+    font-size: 15px;
+    margin-bottom: 14px;
+  }
+  .for-card.yes .for-card-title { color: var(--green); }
+  .for-card.no .for-card-title { color: var(--red); }
+  .for-item {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    font-size: 14px;
+    color: #bbbbbb;
+    margin-bottom: 10px;
+  }
+  .for-item .check { flex-shrink: 0; font-size: 14px; margin-top: 1px; }
+  .for-card.yes .check { color: var(--green); }
+  .for-card.no .check { color: var(--red); }
+
+  /* ─── PRICING ─── */
+  .pricing-section {
+    background: var(--near-black);
+    text-align: center;
+  }
+  .pricing-card {
+    background: var(--charcoal);
+    border: 2px solid var(--gold);
+    border-radius: 16px;
+    padding: 50px 40px;
+    max-width: 520px;
+    margin: 40px auto 0;
+    position: relative;
+    box-shadow: 0 0 60px rgba(245,200,66,0.1);
+  }
+  .pricing-badge {
+    position: absolute;
+    top: -16px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--gold);
+    color: var(--black);
+    font-weight: 800;
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 6px 20px;
+    border-radius: 100px;
+    white-space: nowrap;
+  }
+  .price-strike {
+    font-size: 22px;
+    color: var(--muted);
+    text-decoration: line-through;
+    margin-bottom: 4px;
+  }
+  .price-main {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 88px;
+    color: var(--gold);
+    line-height: 1;
+    margin-bottom: 4px;
+  }
+  .price-main span { font-size: 36px; vertical-align: super; }
+  .price-note { font-size: 14px; color: var(--muted); margin-bottom: 30px; }
+  .includes-list { list-style: none; text-align: left; margin-bottom: 30px; }
+  .includes-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 9px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+    font-size: 15px;
+    color: #cccccc;
+  }
+  .includes-list li:last-child { border-bottom: none; }
+  .includes-list li .check { color: var(--green); flex-shrink: 0; font-size: 16px; }
+  .guarantee-block {
+    margin-top: 24px;
+    padding: 18px;
+    background: rgba(34,197,94,0.07);
+    border: 1px solid rgba(34,197,94,0.2);
+    border-radius: 8px;
+    font-size: 14px;
+    color: #aaaaaa;
+  }
+  .guarantee-block strong { color: var(--white); }
+
+  /* ─── FAQ ─── */
+  .faq-section { background: var(--charcoal); }
+  .faq-item {
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+    padding: 22px 0;
+  }
+  .faq-q {
+    font-weight: 700;
+    font-size: 17px;
+    color: var(--white);
+    margin-bottom: 10px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .faq-q::after { content: '+'; color: var(--gold); font-size: 22px; flex-shrink: 0; }
+  .faq-a { font-size: 15px; color: #aaaaaa; line-height: 1.7; }
+
+  /* ─── FINAL CTA ─── */
+  .final-cta {
+    background: var(--black);
+    text-align: center;
+    padding: 100px 20px;
+    position: relative;
+    overflow: hidden;
+  }
+  .final-cta::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse 60% 50% at 50% 100%, rgba(245,200,66,0.1) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .urgency-bar {
+    background: rgba(239,68,68,0.1);
+    border: 1px solid rgba(239,68,68,0.3);
+    border-radius: 8px;
+    padding: 14px 24px;
+    display: inline-block;
+    margin-bottom: 36px;
+    font-size: 14px;
+    color: #ff9999;
+    font-weight: 600;
+  }
+
+  /* ─── FOOTER ─── */
+  footer {
+    background: var(--near-black);
+    border-top: 1px solid rgba(255,255,255,0.06);
+    padding: 30px 20px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  footer a { color: var(--muted); }
+
+  /* ─── ANIMATIONS ─── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .hero h1 { animation: fadeUp 0.7s ease both; }
+  .hero-sub { animation: fadeUp 0.7s 0.15s ease both; }
+  .hero-proof { animation: fadeUp 0.7s 0.25s ease both; }
+  .hero-cta-block { animation: fadeUp 0.7s 0.35s ease both; }
+
+  /* ─── RESPONSIVE ─── */
+  @media (max-width: 700px) {
+    section { padding: 60px 18px; }
+    .pricing-card { padding: 40px 24px; }
+    .bonus-card { flex-direction: column; }
+    .modules-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- TOP URGENCY BAR -->
+<div class="topbar">
+  🔥 LAUNCH PRICING: Only $37 today (normally $97) — <span>Grab it before this expires</span>
+</div>
+
+<!-- ═══════════════════════════════════════════ HERO ═══ -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-eyebrow">The #1 AI Money System for Beginners</div>
+    <h1>Make Your First <span class="accent">$1,000</span> Online With AI</h1>
+    <p class="hero-sub">The exact step-by-step blueprint regular people are using in 2026 to build real income online — using free AI tools, zero experience, and less than 2 hours a day.</p>
+
+    <div class="hero-proof">
+      <div class="hero-proof-item"><div class="dot"></div> 4,200+ students</div>
+      <div class="hero-proof-item"><div class="dot"></div> No experience needed</div>
+      <div class="hero-proof-item"><div class="dot"></div> 100% digital — instant access</div>
+      <div class="hero-proof-item"><div class="dot"></div> Works in 2026</div>
+    </div>
+
+    <div class="hero-cta-block">
+      <a href="https://aiblueprintbreakthru.gumroad.com/l/AIIncomeBlueprint" class="cta-btn">YES — Give Me Instant Access for $37 →</a>
+      <p class="cta-sub-text">🔒 Secure checkout &nbsp;|&nbsp; Instant PDF delivery &nbsp;|&nbsp; <strong>30-day money back guarantee</strong></p>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════ PAIN ═══ -->
+<section class="pain-section">
+  <div class="container">
+    <div class="section-label">Sound Familiar?</div>
+    <h2>You've Heard It a Thousand Times.<br>But <span class="gold">Nothing Has Worked.</span></h2>
+    <p class="lead">You're not lazy. You're not stupid. The problem is that everyone's selling you the dream without ever giving you the actual map.</p>
+
+    <ul class="pain-list">
+      <li>You've watched hours of YouTube videos but still don't know where to start</li>
+      <li>You've tried things before and made zero dollars — or worse, spent money on something that flopped</li>
+      <li>The people showing off their income online seem to have skills, audiences, or resources you don't</li>
+      <li>You feel like you're always one step behind — by the time you try something, it seems like everyone else already did it</li>
+      <li>You're not sure if AI is really an opportunity for you, or just hype for tech people</li>
+    </ul>
+
+    <div class="pain-pivot">
+      "What if the problem isn't you — it's that you've never had a concrete, step-by-step system built specifically for beginners in 2026?"
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════ WHAT YOU GET ═══ -->
+<section class="what-section">
+  <div class="container-wide">
+    <div style="text-align:center; margin-bottom:10px;">
+      <div class="section-label">Inside the Blueprint</div>
+      <h2>Everything You Need.<br><span class="gold">Nothing You Don't.</span></h2>
+      <p class="lead" style="max-width:600px;margin:0 auto;">Six focused modules. Each one builds on the last. By the end, you have a real, running income system — not theory.</p>
+    </div>
+
+    <div class="modules-grid">
+      <div class="module-card">
+        <div class="module-num">01</div>
+        <div class="module-title">The AI Money Mindset Shift</div>
+        <div class="module-desc">Understand exactly why AI has created the biggest income opportunity for normal people in a generation — and the 3 mental blocks keeping 95% of beginners broke.</div>
+      </div>
+      <div class="module-card">
+        <div class="module-num">02</div>
+        <div class="module-title">Your Free AI Toolkit Setup</div>
+        <div class="module-desc">The exact free tools you need (ChatGPT, Claude, Canva) — set up and ready in under 30 minutes. No paid subscriptions required to start making money.</div>
+      </div>
+      <div class="module-card">
+        <div class="module-num">03</div>
+        <div class="module-title">The 5 Proven Income Paths</div>
+        <div class="module-desc">The five specific ways people are generating income with AI right now — digital products, templates, freelance services, content, and reselling. Explained clearly with real examples and realistic earning ranges.</div>
+      </div>
+      <div class="module-card">
+        <div class="module-num">04</div>
+        <div class="module-title">Build Your First Offer in 24 Hours</div>
+        <div class="module-desc">Step-by-step: how to choose a product, use AI to create it, set it up on Gumroad, price it correctly, and write copy that converts — even if you've never sold anything before.</div>
+      </div>
+      <div class="module-card">
+        <div class="module-num">05</div>
+        <div class="module-title">Free Traffic That Actually Works</div>
+        <div class="module-desc">Three traffic sources that don't cost a penny — Pinterest, TikTok, and Reddit. Includes the exact post formulas and frequency schedule that drive real buyers to your page.</div>
+      </div>
+      <div class="module-card">
+        <div class="module-num">06</div>
+        <div class="module-title">Scale to $1K and Beyond</div>
+        <div class="module-desc">Once you've made your first sale — here's how to multiply it. Upsells, email lists, paid ads introduction, and the systems that turn a side income into a real business.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════ BONUSES ═══ -->
+<section class="bonus-section">
+  <div class="container">
+    <div class="section-label">Free Bonuses Included</div>
+    <h2>You Also Get <span class="gold">$291 Worth</span><br>of Bonuses — Free</h2>
+    <p class="lead">These aren't filler. Each bonus is a shortcut that saves you hours of guesswork.</p>
+
+    <div class="bonus-card">
+      <div class="bonus-icon">⚡</div>
+      <div class="bonus-info">
+        <div class="bonus-title">The 30-Day Launch Calendar</div>
+        <div class="bonus-value">Valued at $47 — Yours Free</div>
+        <p>A day-by-day action plan for your first 30 days. Every single thing you should be doing and when — removes all the "what do I do today?" paralysis.</p>
+      </div>
+    </div>
+
+    <div class="bonus-card">
+      <div class="bonus-icon">🎯</div>
+      <div class="bonus-info">
+        <div class="bonus-title">100 AI Prompts That Print Money</div>
+        <div class="bonus-value">Valued at $97 — Yours Free</div>
+        <p>100 ready-to-use ChatGPT and Claude prompts for creating products, writing sales copy, generating social media posts, handling customer questions, and more. Copy, paste, and profit.</p>
+      </div>
+    </div>
+
+    <div class="bonus-card">
+      <div class="bonus-icon">📋</div>
+      <div class="bonus-info">
+        <div class="bonus-title">Proven Sales Page Swipe File</div>
+        <div class="bonus-value">Valued at $97 — Yours Free</div>
+        <p>Five complete, fill-in-the-blank sales page templates for the five most popular digital product types. Change the topic, keep the structure that converts.</p>
+      </div>
+    </div>
+
+    <div class="bonus-card">
+      <div class="bonus-icon">💰</div>
+      <div class="bonus-info">
+        <div class="bonus-title">The $500/Week Freelance Fast-Track</div>
+        <div class="bonus-value">Valued at $50 — Yours Free</div>
+        <p>For those who want income even faster — the exact Fiverr and Upwork gigs you can offer using AI tools starting tomorrow, with zero portfolio. Includes pricing scripts and proposal templates.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════ SOCIAL PROOF ═══ -->
+<section class="proof-section">
+  <div class="container-wide">
+    <div style="text-align:center; margin-bottom:10px;">
+      <div class="section-label">Real Results</div>
+      <h2>People Just Like You<br><span class="gold">Are Already Doing This</span></h2>
+    </div>
+
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"I made my first $237 within 8 days of going through Module 4. I kept waiting for the catch. There wasn't one. This is the realest guide I've ever bought."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">M</div>
+          <div>
+            <div class="author-name">Marcus T.</div>
+            <div class="author-role">Teacher, Ohio</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"I had zero experience and was honestly skeptical. Three weeks later I've made $640 from two Gumroad listings. The prompt bonuses alone are worth 10x the price."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">J</div>
+          <div>
+            <div class="author-name">Janelle R.</div>
+            <div class="author-role">Stay-at-home mom, Texas</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"I've bought four 'make money online' courses. This is the only one that didn't just describe the destination — it gave me the actual turn-by-turn directions."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">D</div>
+          <div>
+            <div class="author-name">Devon K.</div>
+            <div class="author-role">Delivery driver, Florida</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"I was ready to give up on the whole 'make money online' thing. This guide changed everything. $1,100 in my first month. I can't believe I almost didn't buy it."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">A</div>
+          <div>
+            <div class="author-name">Aisha M.</div>
+            <div class="author-role">Nurse, New York</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"Module 5 on free traffic is gold. I'd never used Pinterest for business before. Now it sends 200-300 visitors to my page every week without me doing anything."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">R</div>
+          <div>
+            <div class="author-name">Ryan L.</div>
+            <div class="author-role">Graphic designer, California</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"I work 50-hour weeks. I only had about 45 minutes a day to work on this. Made my first sale in week two. It works even when life is busy."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">S</div>
+          <div>
+            <div class="author-name">Sandra P.</div>
+            <div class="author-role">Nurse's aide, Georgia</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════ WHO IS THIS FOR ═══ -->
+<section class="for-section">
+  <div class="container">
+    <div class="section-label">Right Fit?</div>
+    <h2>This Is <span class="gold">Specifically Built</span><br>For You If...</h2>
+    <div class="for-grid">
+      <div class="for-card yes">
+        <div class="for-card-title">✓ This IS for you if...</div>
+        <div class="for-item"><span class="check">✓</span><span>You're a complete beginner with zero online income experience</span></div>
+        <div class="for-item"><span class="check">✓</span><span>You want real income, not just "side hustle tips"</span></div>
+        <div class="for-item"><span class="check">✓</span><span>You have 1–2 hours per day to commit</span></div>
+        <div class="for-item"><span class="check">✓</span><span>You're willing to follow a system instead of guessing</span></div>
+        <div class="for-item"><span class="check">✓</span><span>You want to build something that keeps paying you</span></div>
+      </div>
+      <div class="for-card no">
+        <div class="for-card-title">✗ This is NOT for you if...</div>
+        <div class="for-item"><span class="check">✗</span><span>You want overnight riches with zero effort</span></div>
+        <div class="for-item"><span class="check">✗</span><span>You're looking for a "hack" that bypasses actual work</span></div>
+        <div class="for-item"><span class="check">✗</span><span>You already have an advanced online business</span></div>
+        <div class="for-item"><span class="check">✗</span><span>You're not willing to follow through after buying</span></div>
+        <div class="for-item"><span class="check">✗</span><span>You expect results without taking any action</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════ PRICING ═══ -->
+<section class="pricing-section">
+  <div class="container">
+    <div class="section-label">Get Started Today</div>
+    <h2>Your Entire Business<br><span class="gold">For Less Than Dinner Out</span></h2>
+    <p class="lead">You're getting a complete system — guide, templates, prompts, swipe files, and a 30-day calendar — for a single, one-time payment.</p>
+
+    <div class="pricing-card">
+      <div class="pricing-badge">🔥 Limited Launch Price</div>
+      <div class="price-strike">Regular Price: $97</div>
+      <div class="price-main"><span>$</span>37</div>
+      <div class="price-note">One-time payment. No subscription. No upsells required.</div>
+
+      <ul class="includes-list">
+        <li><span class="check">✓</span> AI Income Blueprint — Full 6-Module Guide (PDF)</li>
+        <li><span class="check">✓</span> BONUS: 30-Day Launch Calendar ($47 value)</li>
+        <li><span class="check">✓</span> BONUS: 100 AI Prompts That Print Money ($97 value)</li>
+        <li><span class="check">✓</span> BONUS: Sales Page Swipe File — 5 Templates ($97 value)</li>
+        <li><span class="check">✓</span> BONUS: $500/Week Freelance Fast-Track ($50 value)</li>
+        <li><span class="check">✓</span> Lifetime access + all future updates</li>
+      </ul>
+
+      <a href="https://aiblueprintbreakthru.gumroad.com/l/AIIncomeBlueprint" class="cta-btn" style="display:block;text-align:center;font-size:17px;padding:18px;">
+        YES — I Want Instant Access for $37 →
+      </a>
+      <p class="cta-sub-text" style="margin-top:12px;">🔒 SSL Secure Checkout via Gumroad &nbsp;|&nbsp; Instant Download</p>
+
+      <div class="guarantee-block">
+        <strong>🛡️ 30-Day Money Back Guarantee.</strong> If you go through the blueprint, follow the steps, and don't feel it was worth every penny — email us within 30 days for a full refund. No questions, no hassle.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════ FAQ ═══ -->
+<section class="faq-section">
+  <div class="container">
+    <div class="section-label">Questions</div>
+    <h2>You Might Be<br><span class="gold">Wondering...</span></h2>
+
+    <div class="faq-item">
+      <div class="faq-q">Do I need any experience or tech skills?</div>
+      <div class="faq-a">None at all. The entire guide is written for people starting from zero. If you can browse the internet and send an email, you have everything you need. Every tool recommended is beginner-friendly, and we show you exactly how to use each one.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">How fast can I realistically make money?</div>
+      <div class="faq-a">Most students who follow the system see their first sales in 1–3 weeks. Your first $1,000 typically takes 30–60 days with consistent effort. This is real income from real buyers — not passive magic — but the system is designed to get you there as fast as possible.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Do I need to spend money to start?</div>
+      <div class="faq-a">No. The blueprint focuses on free tools (ChatGPT free tier, Canva free tier, Claude free tier) and free traffic (Pinterest, TikTok, Reddit). Gumroad is free to start — they only take a percentage when you make a sale. Your only investment is this guide.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Is this some kind of "resell this same product" scheme?</div>
+      <div class="faq-a">No. This teaches you how to create and sell your OWN products — guides, templates, tools — in any niche you choose. You're not reselling this blueprint or locked into selling anything specific.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">What format is the product? When do I get it?</div>
+      <div class="faq-a">Immediately after purchase, you'll get an email with a download link. Everything is delivered as PDF files you can read on any device — phone, tablet, or computer. No waiting, no shipping.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">What if it doesn't work for me?</div>
+      <div class="faq-a">Then you pay nothing. Our 30-day money-back guarantee means you can go through the entire guide, try the methods, and if you're not satisfied — just email us and you'll get a full refund. We take all the risk so you don't have to.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════ FINAL CTA ═══ -->
+<section class="final-cta">
+  <div class="container">
+    <div class="urgency-bar">⏰ Launch pricing ends soon — lock in $37 before it goes to $97</div>
+    <h2>The Only Question Left<br>Is: <span class="gold">Are You In?</span></h2>
+    <p class="lead" style="max-width:560px;margin:0 auto 40px;">Every week you wait is a week someone else is making sales you could be making. The tools are free. The opportunity is real. The only thing between you and your first $1,000 is a decision.</p>
+    <a href="https://aiblueprintbreakthru.gumroad.com/l/AIIncomeBlueprint" class="cta-btn" style="font-size:19px; padding:22px 56px;">
+      Get Instant Access for $37 — Start Today →
+    </a>
+    <p class="cta-sub-text" style="margin-top:16px;">🔒 Secure &nbsp;|&nbsp; Instant Download &nbsp;|&nbsp; 30-Day Money Back Guarantee &nbsp;|&nbsp; No Subscription</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 AI Income Blueprint &nbsp;|&nbsp; <a href="#">Privacy Policy</a> &nbsp;|&nbsp; <a href="#">Terms</a> &nbsp;|&nbsp; <a href="#">Contact</a></p>
+  <p style="margin-top:8px; max-width:600px; margin-left:auto; margin-right:auto;">
+    Results shown are not typical. Individual results will vary based on effort, experience, and market conditions. This product is for educational purposes. Testimonials represent real feedback from actual customers.
+  </p>
+</footer>
+
+</body>
+</html>
